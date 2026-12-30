@@ -30,6 +30,7 @@ packages/pack-shared/src/__test__/issue.test.ts
   s_15e1637f6b017d::t_54a20b23969f92 449-540
 packages/utoo-web/tests/ForkedProject.test.ts
   s_15e1637f6b017d::t_bbbdf826f33537 133,157-231
+  s_15e1637f6b017d::t_ac66e60348921e 156
 packages/pack-shared/src/styledString.ts
   s_15e1637f6b017d::t_d9d8fafb5fb9bc 1,29-34,53-55,57-59
 packages/utoo-web/src/project/ForkedProject.ts
@@ -39,6 +40,7 @@ packages/utoo-web/src/project/ForkedProject.ts
   s_15e1637f6b017d::t_232116bebba57e 304,324-325,329,333
 packages/utoo-web/tests/serviceWorker.test.ts
   s_15e1637f6b017d::t_c7f84df523b9ae 1-6,8-9,10-78,83-93,96-101
+  s_15e1637f6b017d::t_a220060c197b83 7,79-82,94-95
 crates/pack-core/js/src/hmr/client-messageport.ts
   s_15e1637f6b017d::t_479dfac4177304 6-9,14,16-21
 crates/pack-core/src/client/context.rs
@@ -65,6 +67,7 @@ e2e/utoo-web/hmr-pipeline.spec.ts
   s_15e1637f6b017d::t_5841b184baf88f 168,226-229,232-233,239,242-243,247,255-269,271-273,281,285,297,301-311,314-329,338,373,375-376,380,400-401,427-437,451,482,508-509,531-532,540-544,558-559,609-619,635,710-711,737-738,759-760
 packages/utoo-web/src/utoo/index.d.ts
   s_15e1637f6b017d::t_768b6f54f6cc49 143,162,164-168,249-250
+  s_15e1637f6b017d::t_c81efa462f92bb 309,315-316
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -104,15 +107,19 @@ packages/utoo-web/src/utoo/index.d.ts
     "t_7c136926cea7a7": 7,
     "t_9841a8a07bc378": 7,
     "t_a1b5923f012dd7": 7,
+    "t_a220060c197b83": 19,
     "t_a80302d78bcd35": 7,
+    "t_ac66e60348921e": 19,
     "t_b81a4e54142fa4": 7,
     "t_bbbdf826f33537": 7,
     "t_bef4fde9b316d2": 7,
     "t_c23ed1b5b5980c": 7,
     "t_c5cdce7c8d4db3": 7,
     "t_c7f84df523b9ae": 7,
+    "t_c81efa462f92bb": 19,
     "t_c9930c038fb41f": 7,
     "t_d9d8fafb5fb9bc": 7,
+    "t_e4306afd5f7814": 19,
     "t_e83afbc9a695b8": 7,
     "t_e92e650e0c9a4d": 7
   }
