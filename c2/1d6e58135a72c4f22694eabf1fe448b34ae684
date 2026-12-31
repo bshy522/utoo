@@ -57,6 +57,7 @@ packages/utoo-web/src/hmr/HmrServer.ts
 packages/utoo-web/src/project/InternalProject.ts
   s_15e1637f6b017d::t_a80302d78bcd35 290-294,302,305,311,314-315,319-323,325,327-332,334,339-343,360-361,369-372
   s_15e1637f6b017d::t_11b480bd2f4ba3 37-42,122-125,344,347-359,362-368
+  s_15e1637f6b017d::t_654e2a1e40cf2d 126
 crates/pack-core/js/src/hmr/messageport.ts
   s_15e1637f6b017d::t_e83afbc9a695b8 4-5,9,13,32,36,38,69-72
 packages/utoo-web/tests/HmrServer.test.ts
@@ -103,6 +104,7 @@ packages/utoo-web/src/utoo/index.d.ts
     "t_5841b184baf88f": 7,
     "t_60e9d073a7cd4c": 7,
     "t_613ac935b87f1e": 7,
+    "t_654e2a1e40cf2d": 26,
     "t_6c7b97b4a384af": 7,
     "t_7c136926cea7a7": 7,
     "t_9841a8a07bc378": 7,
