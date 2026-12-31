@@ -16,6 +16,7 @@ packages/utoo-web/src/project/ForkedProject.ts
   s_15e1637f6b017d::t_1e0572c3588c8c 1-5,110-114
 crates/pack-api/src/versioned_content_map.rs
   s_15e1637f6b017d::t_a46aa7fa55980d 8-9,40,45-46,51-53,55,58-64,66,101,151,171-185,192,237,252-256,340,357,361,371
+  s_15e1637f6b017d::t_2f95a1eb9e4b7a 98-99
 packages/utoo-web/src/serviceWorker/index.ts
   s_15e1637f6b017d::t_c81f218ed0e1d2 180-191,198
 crates/utoo-wasm/src/pack.rs
@@ -64,6 +65,7 @@ packages/utoo-web/src/hmr/HmrServer.ts
     "t_1e0572c3588c8c": 11,
     "t_27490ec8bb6385": 11,
     "t_2968cf1fb8eee0": 12,
+    "t_2f95a1eb9e4b7a": 26,
     "t_6302699f04304b": 12,
     "t_7254350774a1a3": 12,
     "t_757acab4cdf8d8": 12,
